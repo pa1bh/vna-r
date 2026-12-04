@@ -195,7 +195,7 @@ jobs:
             echo "CHANGELOG.md has no section [$v]: a release needs its notes"; exit 1
           fi
           cat notes.md
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           # The archives only: dist also holds the loose files of the artifact
           # `web`, which the platform jobs built into vna-server.
