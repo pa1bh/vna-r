@@ -9,6 +9,10 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+    ignore:
+      # The @1.95 in ci.yml is the oldest supported Rust (rust-version in
+      # Cargo.toml), not a version of the action: it moves only with that.
+      - dependency-name: dtolnay/rust-toolchain
 
   - package-ecosystem: cargo
     directory: /
