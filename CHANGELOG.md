@@ -12,6 +12,24 @@ things that are not backwards compatible, such as the format of the calibration 
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-07
+
+A maintenance release: newer dependencies, nothing new to see or do.
+
+### Changed
+
+- **Dependencies brought up to date.** `cargo update` within the versions that still
+  build with Rust 1.95: 79 packages, among them wgpu 30.0.1 to 30.0.2 and the patch
+  releases of anyhow, clap, clap_complete, env_logger, flate2 and ctrlc. `Cargo.toml`
+  is unchanged. Left for a round of their own, as each changes an API: egui/eframe
+  0.38 with egui_plot 0.39, rfd 0.18, base64 0.23 and tungstenite 0.30.
+- **Newer actions in the build and release workflows** (checkout, upload-artifact,
+  download-artifact, install-nix-action, action-gh-release). This release is the first
+  one built with them.
+
+**Not tried** with an analyzer: the code that talks to the devices is the code of
+0.4.2, and the tests pass, but no sweep was made with this build before the release.
+
 ## [0.4.2] - 2026-11-18
 
 One fix, for the NanoVNA-F.
@@ -696,7 +714,8 @@ Internal version: LiteVNA 64/67 through the binary register protocol, SOLT calib
 with kit fit and interpolation, Smith chart and seven views, markers, references,
 segments, TDR with gating, Touchstone export and import, CLI with the same functions.
 
-[Unreleased]: https://github.com/pa1bh/vna-r/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/pa1bh/vna-r/compare/v0.4.3...HEAD
+[0.4.3]: https://github.com/pa1bh/vna-r/releases/tag/v0.4.3
 [0.4.2]: https://github.com/pa1bh/vna-r/releases/tag/v0.4.2
 [0.4.1]: https://github.com/pa1bh/vna-r/releases/tag/v0.4.1
 [0.4.0]: https://github.com/pa1bh/vna-r/releases/tag/v0.4.0
